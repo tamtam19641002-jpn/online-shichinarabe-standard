@@ -1,0 +1,13 @@
+{
+  "name": "shichinarabe-home-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "自宅サーバーで遊べるオンライン七並べ",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
