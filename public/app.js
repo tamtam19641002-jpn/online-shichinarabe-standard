@@ -7,6 +7,7 @@ const rankName = rank => ({ 1: 'A', 11: 'J', 12: 'Q', 13: 'K' }[rank] || rank);
 const cardUrl = card => `/cards/${card.suit}_${rankName(card.rank)}.jpg`;
 const send = payload => ws.readyState === WebSocket.OPEN && ws.send(JSON.stringify(payload));
 const sessionKeys = ['roomId', 'playerId', 'gameState', 'rejoin'];
+const mainUrl = 'https://tamtam-card-arcade.onrender.com/';
 
 function startTitleIntro() {
   const ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
@@ -33,6 +34,9 @@ function runGameShuffle() {
 }
 
 function clearSession() { sessionKeys.forEach(key => localStorage.removeItem(key)); }
+function goMain() { location.href = mainUrl; }
+$('goMainTop').onclick = goMain;
+$('goMainGame').onclick = goMain;
 function show(name) { $('home').hidden = name !== 'home'; $('lobby').hidden = name !== 'lobby'; $('game').hidden = name !== 'game'; $('endScreen').hidden = name !== 'end'; }
 function setMessage(message) { $('message').textContent = message || ''; }
 function playerName(id) { return state?.players.find(player => player.id === id)?.name || 'プレイヤー'; }

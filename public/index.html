@@ -3,7 +3,7 @@
 <body><main>
   <header class="hero intro-playing">
     <div class="card-fan" aria-hidden="true"><img data-suit="S" src="/cards/S_A.jpg" alt=""><img data-suit="H" src="/cards/H_Q.jpg" alt=""><img data-suit="D" src="/cards/D_K.jpg" alt=""><img data-suit="C" src="/cards/C_J.jpg" alt=""></div>
-    <div class="hero-copy"><p class="eyebrow">ONLINE CARD GAME</p><h1>オンライン七並べ</h1><p class="subtitle">お気に入りの絵柄で、みんなと七並べ。</p></div>
+    <div class="hero-copy"><p class="eyebrow">ONLINE CARD GAME</p><h1>オンライン七並べ</h1><p class="subtitle">お気に入りの絵柄で、みんなと七並べ。</p><div class="hero-actions"><button id="goMainTop" class="secondary">メインへ戻る</button></div></div>
   </header>
 
   <section id="home" class="panel">
@@ -22,7 +22,7 @@
   <section id="lobby" class="panel" hidden><h2>ルーム <span id="currentRoomId"></span></h2><p id="roomRule"></p><h3>参加者</h3><div id="players"></div><p>4人未満の空席にはNPCが入ります。</p><button id="startRoom">ゲーム開始</button><button id="lobbyReset" class="danger">ルームをリセット</button></section>
   <p id="message">名前を入力してルームを作るか参加してください</p>
 
-  <section id="game" hidden><div id="status"></div><button id="passTop" class="pass-button">パス</button><div id="board"></div><h2>あなたの手札</h2><div id="hand"></div><section class="bottom-game-status" aria-label="対戦状況"><h3>対戦状況</h3><div id="playerStatusBottom" class="player-status compact-player-status"></div></section><button id="passBottom" class="pass-button pass-bottom">パス</button><button id="reset" class="danger">ゲームをリセットしてロビーへ</button></section>
+  <section id="game" hidden><div class="game-toolbar"><button id="goMainGame" class="secondary">メインへ戻る</button></div><div id="status"></div><button id="passTop" class="pass-button">パス</button><div id="board"></div><h2>あなたの手札</h2><div id="hand"></div><section class="bottom-game-status" aria-label="対戦状況"><h3>対戦状況</h3><div id="playerStatusBottom" class="player-status compact-player-status"></div></section><button id="passBottom" class="pass-button pass-bottom">パス</button><button id="reset" class="danger">ゲームをリセットしてロビーへ</button></section>
   <div id="shuffleOverlay" class="shuffle-overlay" hidden><div class="shuffle-stage"><p>カードをシャッフル中…</p><div id="shuffleCards" class="shuffle-cards" aria-hidden="true"></div></div></div>
   <section id="endScreen" class="end-screen" hidden><h2>ゲームを終了しました</h2><p>また遊びに来てください。</p></section>
 </main>
