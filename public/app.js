@@ -8,6 +8,7 @@ const cardUrl = card => `/cards/${card.suit}_${rankName(card.rank)}.jpg`;
 const send = payload => ws.readyState === WebSocket.OPEN && ws.send(JSON.stringify(payload));
 const sessionKeys = ['roomId', 'playerId', 'gameState', 'rejoin'];
 const mainUrl = 'https://tamtam-card-arcade.onrender.com/';
+window.setTimeout(() => $('openingSplash')?.remove(), 1450);
 
 function startTitleIntro() {
   const ranks = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
